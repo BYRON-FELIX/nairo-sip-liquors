@@ -1,0 +1,24 @@
+.offers-header {
+  background: var(--surface);
+  border-bottom: 1px solid #1e1e1e;
+  padding: 60px 0 40px;
+}
+
+.offers-header h1 {
+  font-size: 2.5rem;
+  margin: 8px 0;
+}
+
+.offers-header p {
+  color: var(--text-muted);
+}
+
+.offers-body {
+  padding: 50px 24px 80px;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}

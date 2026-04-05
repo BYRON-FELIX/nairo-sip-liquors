@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 520" fill="none">
+  <defs>
+    <linearGradient id="whiskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a1000;stop-opacity:1" />
+      <stop offset="25%" style="stop-color:#3d2200;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#5c3500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#241600;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="whiskShine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:rgba(255,200,80,0);stop-opacity:0" />
+      <stop offset="35%" style="stop-color:rgba(255,200,80,0.07);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(255,200,80,0);stop-opacity:0" />
+    </linearGradient>
+    <linearGradient id="whiskLabel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5e6c8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d4b896;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="liquidGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(200,120,20,0.3);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgba(150,80,10,0.15);stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Cap -->
+  <rect x="52" y="15" width="36" height="30" rx="5" fill="#2a1800"/>
+  <rect x="50" y="12" width="40" height="10" rx="4" fill="#c8922a"/>
+  <rect x="54" y="22" width="32" height="20" rx="3" fill="#1a0e00"/>
+
+  <!-- Neck - wider for whisky -->
+  <rect x="50" y="42" width="40" height="70" rx="6" fill="url(#whiskGrad)"/>
+  <rect x="53" y="42" width="12" height="70" rx="4" fill="url(#whiskShine)"/>
+
+  <!-- Collar ring -->
+  <rect x="46" y="108" width="48" height="10" rx="3" fill="#c8922a" opacity="0.8"/>
+
+  <!-- Shoulder - broad whisky shape -->
+  <path d="M50 116 Q20 145 16 185 L124 185 Q120 145 90 116 Z" fill="url(#whiskGrad)"/>
+
+  <!-- Body - wide square-ish whisky bottle -->
+  <rect x="14" y="183" width="112" height="270" rx="10" fill="url(#whiskGrad)"/>
+
+  <!-- Liquid visible through glass -->
+  <rect x="16" y="185" width="108" height="268" rx="9" fill="url(#liquidGrad)"/>
+
+  <!-- Shine on body -->
+  <rect x="18" y="185" width="28" height="268" rx="8" fill="url(#whiskShine)"/>
+
+  <!-- Label - cream/parchment style -->
+  <rect x="20" y="220" width="100" height="130" rx="5" fill="url(#whiskLabel)" opacity="0.95"/>
+  <rect x="23" y="223" width="94" height="124" rx="4" fill="none" stroke="rgba(139,96,0,0.4)" stroke-width="1.5"/>
+
+  <!-- Decorative top of label -->
+  <path d="M35 235 Q70 228 105 235" stroke="#8b6000" stroke-width="1" fill="none"/>
+
+  <!-- Label content -->
+  <text x="70" y="250" text-anchor="middle" font-family="serif" font-size="6" fill="#3d2200" font-weight="bold" letter-spacing="2">NAIRO SIP</text>
+  <line x1="28" y1="255" x2="112" y2="255" stroke="#8b6000" stroke-width="0.8" opacity="0.5"/>
+  <text x="70" y="272" text-anchor="middle" font-family="serif" font-size="13" fill="#1a0a00" font-weight="bold">WHISKY</text>
+  <text x="70" y="285" text-anchor="middle" font-family="serif" font-size="6" fill="#3d2200" letter-spacing="1">SINGLE MALT</text>
+  <line x1="28" y1="292" x2="112" y2="292" stroke="#8b6000" stroke-width="0.8" opacity="0.5"/>
+  <text x="70" y="305" text-anchor="middle" font-family="serif" font-size="6" fill="#3d2200">AGED 12 YEARS</text>
+  <text x="70" y="318" text-anchor="middle" font-family="serif" font-size="5" fill="#5a3a00">NAIROBI, KENYA</text>
+  <text x="70" y="330" text-anchor="middle" font-family="serif" font-size="5" fill="#5a3a00">750ml · 40% vol</text>
+
+  <!-- Decorative bottom of label -->
+  <path d="M35 336 Q70 343 105 336" stroke="#8b6000" stroke-width="1" fill="none"/>
+
+  <!-- Bottom of bottle -->
+  <ellipse cx="70" cy="453" rx="56" ry="10" fill="#0f0800"/>
+  <rect x="14" y="445" width="112" height="12" rx="5" fill="#120a00"/>
+
+  <!-- Edge highlight -->
+  <rect x="14" y="185" width="5" height="268" rx="3" fill="rgba(255,180,50,0.06)"/>
+</svg>
