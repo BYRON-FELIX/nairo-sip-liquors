@@ -72,9 +72,9 @@ const ProductDetail = () => {
           <div className="detail-image">
             {product.image ? (
               <img
-                src={`http://127.0.0.1:8000${product.image}`}
-                alt={product.name}
-              />
+  src={product.image.startsWith('http') ? product.image : `http://127.0.0.1:8000${product.image}`}
+  alt={product.name}
+/>
             ) : (
               <div className="detail-placeholder">🥃</div>
             )}

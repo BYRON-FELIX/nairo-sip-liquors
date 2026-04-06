@@ -48,17 +48,17 @@ const Home = () => {
 
   {/* Wine Bottle - Left */}
   <img
-    src="/bottles/wine.svg"
-    alt="Premium Wine"
-    className="hero-bottle-left"
-  />
+  src="/bottles/wine.png"
+  alt="Premium Wine"
+  className="hero-bottle-left"
+/>
 
   {/* Whisky Bottle - Right */}
   <img
-    src="/bottles/whisky.svg"
-    alt="Premium Whisky"
-    className="hero-bottle-right"
-  />
+  src="/bottles/whisky.png"
+  alt="Premium Whisky"
+  className="hero-bottle-right"
+/>
 
   <div className="container hero-content">
     <span className="hero-tag">🇰🇪 Nairobi's #1 Liquor Store</span>

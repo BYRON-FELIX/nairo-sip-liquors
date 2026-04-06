@@ -266,26 +266,51 @@
   color: var(--accent);
 }
 /* BOTTLE DECORATIONS */
+/* BOTTLE DECORATIONS */
 .hero-bottle-left,
 .hero-bottle-right {
   position: absolute;
   bottom: 0;
-  height: 85%;
-  opacity: 0.85;
+  height: 100%;
+  width: auto;
+  max-width: 400px;
+  object-fit: contain;
   pointer-events: none;
   animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 20px 40px rgba(200,146,42,0.2));
 }
 
 .hero-bottle-left {
-  left: 2%;
+  left: 3%;
   animation-delay: 0s;
 }
 
 .hero-bottle-right {
-  right: 2%;
+  right: 3%;
   animation-delay: 3s;
 }
 
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-18px); }
+  100% { transform: translateY(0px); }
+}
+
+@media (max-width: 1100px) {
+  .hero-bottle-left,
+  .hero-bottle-right {
+    height: 65%;
+    max-width: 200px;
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-bottle-left,
+  .hero-bottle-right {
+    display: none;
+  }
+}
 @keyframes float {
   0%   { transform: translateY(0px); }
   50%  { transform: translateY(-18px); }

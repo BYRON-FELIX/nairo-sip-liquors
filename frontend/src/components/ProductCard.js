@@ -16,7 +16,7 @@ const ProductCard = ({ product }) => {
     <div className="product-card">
       <Link to={`/shop/${product.slug}`} className="product-card-image">
         {product.image ? (
-          <img src={`http://127.0.0.1:8000${product.image}`} alt={product.name} />
+         <img src={product.image.startsWith('http') ? product.image : `http://127.0.0.1:8000${product.image}`} alt={product.name} />
         ) : (
           <div className="product-card-placeholder">🥃</div>
         )}
